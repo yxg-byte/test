@@ -1,0 +1,9 @@
+cd Desktop/
+cd git_test
+#git init
+git status
+git add . #add all in the current directory
+git commit -m "first change"
+
+git add "hello_world.txt"
+git commit -m "second change"
