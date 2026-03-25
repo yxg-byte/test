@@ -7,3 +7,7 @@ git commit -m "first change"
 
 git add "hello_world.txt"
 git commit -m "second change"
+
+git rm --cached "test_git.R"
+git branch login
+git checkout login   #changing branch from master to login
